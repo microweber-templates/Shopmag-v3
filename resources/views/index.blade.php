@@ -35,7 +35,8 @@
     .mag-page p.mag-count { margin: 0 0 18px; text-align: left; color: #9a9a9a; font-size: 13px; }
     .mag-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 22px; text-align: left; }
     .mag-product img { width: 100%; aspect-ratio: 1 / 1.05; object-fit: cover; background: #f3f3f3; display: block; }
-    .mag-product h3 { margin: 12px 0 4px; font-size: 15px; font-weight: 400; color: #3a3a3a; }
+    .mag-product h3 { margin: 12px 0 0; font-size: 15px; font-weight: 400; color: #3a3a3a; }
+    .mag-page p.mag-kind { margin: 1px 0 4px; font-size: 13px; font-weight: 600; color: #2b2b2b; }
     .mag-page p.mag-price { margin: 0; color: #6a6a6a; font-size: 14px; }
     .mag-page p.mag-price s { color: #9a9a9a; text-decoration: line-through; margin-right: 8px; }
     .mag-footer { background: #f6f6f6; margin-top: 70px; padding: 54px 0 28px; }
@@ -62,8 +63,21 @@
         .mag-nav a { font-size: 11px; white-space: nowrap; }
         .mag-tools { gap: 6px; flex: 0 0 auto; }
         .mag-page a.mag-login { font-size: 11px; padding: 5px 7px; }
-        .mag-hero { min-height: 680px; background-position: right center; }
-        .mag-hero-copy { width: 58%; top: 22%; }
+        .mag-hero {
+            min-height: 680px;
+            background-color: #ececec;
+            background-repeat: no-repeat;
+            background-position: right bottom;
+            background-size: auto 420px;
+        }
+        .mag-hero-copy {
+            position: relative;
+            top: auto;
+            width: 100%;
+            transform: none;
+            padding: 48px 12px 24px;
+            background: #ececec;
+        }
         .mag-coll-grid, .mag-grid, .mag-foot-grid { grid-template-columns: 1fr; }
         .mag-card img { height: 320px; }
     }
@@ -124,51 +138,61 @@
                 <article class="mag-product">
                     <img src="{{ template_asset('img/catalog/men-shirt.jpg') }}" alt="Men Shirt">
                     <h3>Men Shirt</h3>
+                    <p class="mag-kind">Men Shirt</p>
                     <p class="mag-price"><s>$180.00</s> $200.00</p>
                 </article>
                 <article class="mag-product">
                     <img src="{{ template_asset('img/catalog/men-shirt-blue.jpg') }}" alt="Men shirt blue">
                     <h3>Men shirt blue</h3>
+                    <p class="mag-kind">Men Shirt Blue</p>
                     <p class="mag-price">$ 15.99</p>
                 </article>
                 <article class="mag-product">
                     <img src="{{ template_asset('img/catalog/men-white-shoe.jpg') }}" alt="Men white shoe">
                     <h3>Men white shoe</h3>
+                    <p class="mag-kind">Men Shoe White</p>
                     <p class="mag-price">$ 89.89</p>
                 </article>
                 <article class="mag-product">
                     <img src="{{ template_asset('img/catalog/men-tshirt.jpg') }}" alt="Men T-shirt">
                     <h3>Men T-shirt</h3>
+                    <p class="mag-kind">Men T-Shirt</p>
                     <p class="mag-price">$ 45.99</p>
                 </article>
                 <article class="mag-product">
                     <img src="{{ template_asset('img/catalog/women-clothe.jpg') }}" alt="Women clothe">
                     <h3>Women clothe</h3>
+                    <p class="mag-kind">Women Clothe Clothes</p>
                     <p class="mag-price">$ 56.99</p>
                 </article>
                 <article class="mag-product">
                     <img src="{{ template_asset('img/catalog/women-jacket.jpg') }}" alt="Women Jacket">
                     <h3>Women Jacket</h3>
+                    <p class="mag-kind">Women Jacket</p>
                     <p class="mag-price">$ 89.00</p>
                 </article>
                 <article class="mag-product">
                     <img src="{{ template_asset('img/catalog/women-winter.jpg') }}" alt="Women winter jacket">
                     <h3>Women winter jacket</h3>
+                    <p class="mag-kind">Women Jacket Winter</p>
                     <p class="mag-price">$ 130.89</p>
                 </article>
                 <article class="mag-product">
                     <img src="{{ template_asset('img/catalog/women-shoe.jpg') }}" alt="Women shoe">
                     <h3>Women shoe</h3>
+                    <p class="mag-kind">Women Shoe</p>
                     <p class="mag-price">$ 89.99</p>
                 </article>
                 <article class="mag-product">
                     <img src="{{ template_asset('img/catalog/women-new-shoe.jpg') }}" alt="women new shoe">
                     <h3>women new shoe</h3>
+                    <p class="mag-kind">Women New Shoe</p>
                     <p class="mag-price">$ 190.00</p>
                 </article>
                 <article class="mag-product">
                     <img src="{{ template_asset('img/catalog/women-bag.jpg') }}" alt="Women Bag">
                     <h3>Women Bag</h3>
+                    <p class="mag-kind">Women Bag New</p>
                     <p class="mag-price"><s>$1,050.00</s> $1,190.50</p>
                 </article>
             </div>
@@ -202,7 +226,6 @@
                     <div class="mag-socials">
                         <a class="mag-soc" href="https://facebook.com/" aria-label="Facebook"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1z"/></svg></a>
                         <a class="mag-soc" href="https://twitter.com/" aria-label="Twitter"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M20 7.4c-.6.3-1.2.4-1.9.5.7-.4 1.2-1 1.4-1.8-.6.4-1.3.7-2.1.8A3.2 3.2 0 0 0 12 9.3c0 .3 0 .5.1.7-2.7-.1-5.1-1.4-6.7-3.4-.3.5-.4 1-.4 1.6 0 1.1.6 2.1 1.4 2.7-.5 0-1-.2-1.5-.4v.1c0 1.6 1.1 2.9 2.6 3.2-.3.1-.6.1-.9.1-.2 0-.4 0-.6-.1.4 1.3 1.6 2.2 3 2.3A6.5 6.5 0 0 1 4 17.6 9.1 9.1 0 0 0 9 19c6 0 9.3-5 9.3-9.3v-.4c.6-.5 1.2-1.1 1.7-1.9z"/></svg></a>
-                        <a class="mag-soc" href="https://instagram.com/" aria-label="Instagram"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M12 8.2A3.8 3.8 0 1 0 15.8 12 3.8 3.8 0 0 0 12 8.2zm0 6.2A2.4 2.4 0 1 1 14.4 12 2.4 2.4 0 0 1 12 14.4zM17.2 8a1 1 0 1 1-1-1 1 1 0 0 1 1 1zM19.5 8.1a5 5 0 0 0-1.4-3.5A5 5 0 0 0 14.6 3.2H9.4A5 5 0 0 0 5.9 4.6 5 5 0 0 0 4.5 8.1v5.2a5 5 0 0 0 1.4 3.5 5 5 0 0 0 3.5 1.4h5.2a5 5 0 0 0 3.5-1.4 5 5 0 0 0 1.4-3.5z"/></svg></a>
                         <a class="mag-soc" href="https://pinterest.com/" aria-label="Pinterest"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-3.3 17.4c-.1-.7-.2-1.8 0-2.6l1.5-6.3s-.4-.7-.4-1.8c0-1.7 1-3 2.2-3 1 0 1.6.8 1.6 1.7 0 1-.7 2.6-1 4-.3 1.2.6 2.2 1.8 2.2 2.1 0 3.6-2.7 3.6-5.9 0-2.4-1.6-4.3-4.6-4.3A4.8 4.8 0 0 0 7.2 10c0 .9.3 1.8.7 2.3a.3.3 0 0 1 .1.3l-.3 1c0 .2-.2.2-.3.1-1.2-.5-1.8-1.9-1.8-3.4 0-2.8 2.4-6.1 7.1-6.1 3.8 0 6.3 2.7 6.3 5.7 0 3.9-2.2 6.8-5.4 6.8-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.8 1.9-1.2 2.6A9 9 0 1 0 12 3z"/></svg></a>
                     </div>
                 </div>
