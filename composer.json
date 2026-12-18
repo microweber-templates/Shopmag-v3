@@ -1,0 +1,24 @@
+{
+    "name": "microweber-templates/shopmag",
+    "description": "Shopmag — a thin child of the Base template.",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "shopmag",
+        "child",
+        "base"
+    ],
+    "extra": {
+        "preview_url": "https://templates.microweber.com/shopmag/public",
+        "target-dir": "Shopmag"
+    },
+    "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+    "name": "Shopmag",
+    "alias": "shopmag",
+    "description": "Shopmag — a thin child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Shopmag\\Providers\\ShopmagTemplateServiceProvider"
+    ],
+    "files": []
+}
