@@ -85,6 +85,7 @@
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 <div class="mag-page">
     <header class="mag-header">
         <div class="mag-wrap mag-bar">
@@ -247,5 +248,6 @@
             </div>
         </div>
     </footer>
+</div>
 </div>
 @endsection

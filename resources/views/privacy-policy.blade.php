@@ -107,6 +107,7 @@ description: What the Shopmag demo store keeps.
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 
 <div class="mag-page">
     <header class="mag-header">
@@ -191,5 +192,6 @@ description: What the Shopmag demo store keeps.
             </div>
         </div>
     </footer>
+</div>
 </div>
 @endsection

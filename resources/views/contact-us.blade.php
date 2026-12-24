@@ -107,6 +107,7 @@ description: Studio address and a note to Shopmag.
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 
 <div class="mag-page">
     <header class="mag-header">
@@ -198,5 +199,6 @@ description: Studio address and a note to Shopmag.
             </div>
         </div>
     </footer>
+</div>
 </div>
 @endsection

@@ -107,6 +107,7 @@ description: The Shopmag studio and catalog.
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 
 <div class="mag-page">
     <header class="mag-header">
@@ -206,5 +207,6 @@ description: The Shopmag studio and catalog.
             </div>
         </div>
     </footer>
+</div>
 </div>
 @endsection

@@ -107,6 +107,7 @@ description: Free shipping and tracking for Shopmag orders.
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 
 <div class="mag-page">
     <header class="mag-header">
@@ -190,5 +191,6 @@ description: Free shipping and tracking for Shopmag orders.
             </div>
         </div>
     </footer>
+</div>
 </div>
 @endsection

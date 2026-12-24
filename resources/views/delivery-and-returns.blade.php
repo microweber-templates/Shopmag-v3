@@ -107,6 +107,7 @@ description: Shopmag delivery windows and the 30-day return.
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 
 <div class="mag-page">
     <header class="mag-header">
@@ -191,5 +192,6 @@ description: Shopmag delivery windows and the 30-day return.
             </div>
         </div>
     </footer>
+</div>
 </div>
 @endsection

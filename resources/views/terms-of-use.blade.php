@@ -107,6 +107,7 @@ description: Rules for browsing and buying from Shopmag.
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 
 <div class="mag-page">
     <header class="mag-header">
@@ -191,5 +192,6 @@ description: Rules for browsing and buying from Shopmag.
             </div>
         </div>
     </footer>
+</div>
 </div>
 @endsection
