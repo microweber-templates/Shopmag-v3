@@ -107,8 +107,8 @@
 
     <section class="mag-hero" style="background-image: url('{{ template_asset('img/catalog/hero.jpg') }}');">
         <div class="mag-hero-copy">
-            <h1>My Slider</h1>
-            <p>Your slogan here</p>
+            <h1>The new collection</h1>
+            <p>Style that moves with you</p>
             <a class="mag-see" href="{{ site_url() }}shop">See more</a>
         </div>
     </section>
@@ -132,8 +132,8 @@
 
     <section class="mag-catalog">
         <div class="mag-wrap">
-            <h2>Heading title</h2>
-            <p class="mag-lede">Lorem Ipsum is simply dummy text of the printing and typesetting</p>
+            <h2>New this season</h2>
+            <p class="mag-lede">Fresh styles for the new season, picked by our editors</p>
             <p class="mag-count">Displaying 10 of 10 result(s).</p>
             <div class="mag-grid">
                 <article class="mag-product">
